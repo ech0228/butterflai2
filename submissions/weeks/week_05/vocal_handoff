@@ -1,0 +1,32 @@
+HANDOFF
+turns: 8
+learns by: example and analogy
+domain: point processes | level: 2 | milestone: none | anchor: none
+other deployed: none
+other open: marginal intensity
+
+domain: statistical inference | level: 2 | milestone: 3 not yet | anchor: none
+other deployed: none
+other open: ablation, leaderboard, generalization, overfitting, metric gaming, model selection
+
+domain: solar cycle physics | level: 2 | milestone: 2 reached | anchor: none
+Waldmeier effect | claim: no | prior: none | end: unused | no quote
+other deployed: none
+other open: hemispheric asymmetry
+
+domain: machine learning | level: 2 | milestone: 2 reached | anchor: automatic differentiation
+neural field | claim: no | prior: none | end: introduced | no quote
+multilayer perceptron | claim: no | prior: none | end: introduced | no quote
+activation function | claim: no | prior: none | end: introduced | no quote
+tensor | claim: no | prior: none | end: introduced | no quote
+automatic differentiation | claim: no | prior: none | end: introduced | no quote
+gradient descent | claim: no | prior: none | end: introduced | no quote
+Adam optimizer | claim: no | prior: none | end: introduced | no quote
+learning rate | claim: no | prior: none | end: introduced | no quote
+epoch | claim: no | prior: none | end: introduced | no quote
+initialization | claim: no | prior: none | end: introduced | no quote
+conditioning | claim: no | prior: none | end: introduced | no quote
+FiLM | claim: no | prior: none | end: introduced | no quote
+validation set | claim: no | prior: none | end: deployed | "hopefully the testing vs validation score would reveal whether the prediction is valid"
+other deployed: none
+other open: none
